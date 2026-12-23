@@ -5,7 +5,7 @@
 <title>Contatti DSA · Frog’s</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#45802A">
-<meta name="description" content="Come contattare Frog's ai sensi del Digital Services Act: recapiti per autorità e utenti.">
+<meta name="description" content="Contatti DSA di Frog's e modulo per segnalare un contenuto illecito.">
 <link rel="icon" type="image/png" href="icon-192.png?v=2">
 <style>
 :root { --bg:#F8FAEC; --surface:#fff; --fg:#222B16; --muted:#626E50; --line:#E2E8CC; --accent:#45802A; --soft:#E4F0C9; --amber:#FBEBC8; }
@@ -27,37 +27,95 @@ table { border-collapse: collapse; width: 100%; font-size: 14.5px; margin: 10px 
 th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
 th { background: var(--soft); }
 .foot { margin-top: 36px; color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--line); padding-top: 14px; }
+
+form label { display:block; font-weight:600; margin:14px 0 4px; }
+form small, .nota { display:block; color:var(--muted); font-weight:400; font-size:14.5px; margin:2px 0 6px; }
+input[type=text], input[type=email], textarea { width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--surface); }
+textarea { min-height:120px; resize:vertical; }
+.chk { display:flex; gap:10px; align-items:flex-start; font-weight:400; }
+.chk input { margin-top:5px; }
+button { font:inherit; font-weight:600; background:var(--accent); color:#fff; border:0; border-radius:12px; padding:12px 20px; margin-top:16px; cursor:pointer; }
+button[disabled] { opacity:.6; }
+.err { color:#b3261e; font-weight:600; }
+.hp { position:absolute; left:-9999px; height:0; overflow:hidden; }
+.esito { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px; }
 </style>
 </head>
 <body>
 <div class="wrap">
 <div class="top"><b>Frog’s</b><nav><a href="./">Torna all'app</a><a href="termini.html">Termini</a><a href="privacy.html">Privacy</a></nav></div>
 
-<h1>Contatti DSA</h1>
-<p class="meta">Ultimo aggiornamento: 8 dicembre 2026</p>
-<p class="box">Come contattare Frog’s ai sensi del Regolamento (UE) 2022/2065 (Digital Services Act). Non serve un account.</p>
-
-<h2>Autorità</h2>
-<p>Per le autorità degli Stati membri, la Commissione europea e il Comitato europeo per i servizi digitali (art. 11).</p>
-<ul>
-<li>Recapito elettronico: <a href="mailto:info@frogsapp.com">info@frogsapp.com</a></li>
-<li>Lingue accettate: italiano e inglese</li>
-</ul>
-
-<h2>Utenti</h2>
-<p>Per domande sulle regole del servizio, sulla moderazione e sulle decisioni prese sui contenuti (art. 12). Le richieste sono lette e gestite da una persona.</p>
-<ul>
-<li>Recapito elettronico: <a href="mailto:info@frogsapp.com">info@frogsapp.com</a></li>
-<li>Lingue accettate: italiano e inglese</li>
-</ul>
-
-<h2>Segnalare un contenuto illecito</h2>
-<p>Dall'app, tocca <b>Segnala</b> sul contenuto. È un canale separato dai recapiti qui sopra.</p>
-
-<h2>Reclami</h2>
-<p>Se non sei soddisfatto puoi rivolgerti all'AGCOM, coordinatore dei servizi digitali in Italia (art. 53).</p>
-
+<h1>Contatti DSA e segnalazione di contenuti illeciti</h1>
+<p class="meta">Versione del 23 dicembre 2026</p>
+<h2>Gestore e punti di contatto</h2>
+<p>Frog’s è gestita da Matteo Bongiorno, Italia. Puoi contattare il gestore all'indirizzo <a href="mailto:info@frogsapp.com">info@frogsapp.com</a>, anche se non disponi di un account Frog’s. Le comunicazioni sono ricevute e gestite da una persona. Sono accettate comunicazioni in italiano e in inglese.</p>
+<h2>Autorità competenti (art. 11 del Regolamento (UE) 2022/2065)</h2>
+<p>Le autorità degli Stati membri, la Commissione europea e il Comitato europeo per i servizi digitali possono utilizzare il punto di contatto elettronico <a href="mailto:info@frogsapp.com">info@frogsapp.com</a> per le comunicazioni relative al regolamento sui servizi digitali (Digital Services Act, DSA).</p>
+<h2>Utenti e destinatari del servizio (art. 12 DSA)</h2>
+<p>Gli utenti, anche non registrati, possono comunicare con Frog’s tramite <a href="mailto:info@frogsapp.com">info@frogsapp.com</a> per richieste relative al servizio, segnalazioni, questioni di sicurezza, contestazioni ed esercizio dei propri diritti. L'assistenza non è basata esclusivamente su strumenti automatizzati.</p>
+<h2 lang="en">English – DSA points of contact</h2>
+<div lang="en"><p>Frog’s is operated by Matteo Bongiorno, Italy. The electronic point of contact for competent authorities under Article 11 of Regulation (EU) 2022/2065 and for recipients of the service under Article 12 is <a href="mailto:info@frogsapp.com">info@frogsapp.com</a>. Communications are accepted in Italian and English and are handled by a person. No account is required to contact us or submit a notice of illegal content using the form on this page. Please identify the content precisely and explain why you consider it illegal. For requests concerning personal data, please refer to our Privacy Notice.</p>
+</div>
+<h2 id="segnala">Segnala un contenuto illecito (art. 16 DSA)</h2>
+<p>Se ritieni che un contenuto disponibile su Frog’s sia illecito, puoi segnalarlo anche senza registrarti, usando il modulo qui sotto. Se possiedi un account puoi inoltre utilizzare gli strumenti «Segnala» disponibili nell'app per i contenuti e i profili.</p>
+<p>Descrivi il contenuto con precisione sufficiente a individuarlo. Spiega perché lo ritieni illecito, fornendo gli elementi utili a comprendere il motivo della segnalazione. Non trasmettere copie di materiale illecito, dati personali non necessari, password o credenziali. Il modulo non richiede documenti o allegati. Per situazioni di pericolo immediato per persone o minori, rivolgiti senza ritardo alle autorità competenti.</p>
+<p>Ricevi un riferimento univoco. Se indichi un indirizzo email, ricevi anche la conferma di ricezione e la decisione motivata, nonché le comunicazioni relative a eventuali approfondimenti. Prendiamo in carico le segnalazioni entro 24 ore nei giorni lavorativi (dal lunedì al venerdì, esclusi i festivi) e le concludiamo ordinariamente entro 7 giorni; i casi urgenti sono trattati senza ritardo. Quando sono necessari ulteriori accertamenti, comunichiamo la proroga motivata e procediamo al riesame entro 30 giorni dalla proroga. Le segnalazioni sono valutate in modo tempestivo, diligente, obiettivo e non arbitrario.</p>
+<h2>Modulo – Segnala un contenuto illecito</h2>
+<form id="f" novalidate>
+<div class="hp" aria-hidden="true"><label>Non compilare <input type="text" id="sito" tabindex="-1" autocomplete="off"></label></div>
+<h3>1. Individuazione del contenuto</h3>
+<label for="contenuto">Dove si trova il contenuto? (Obbligatorio)<small>Inserisci il collegamento esatto, ove disponibile, oppure gli elementi che consentono di individuare il contenuto (ad esempio tipologia, nome del profilo, titolo della ricetta, data indicativa o altri riferimenti pertinenti).</small></label>
+<textarea id="contenuto" maxlength="1000" required></textarea>
+<h3>2. Motivo della segnalazione</h3>
+<label for="motivo">Perché ritieni che il contenuto sia illecito? (Obbligatorio)<small>Fornisci una spiegazione circostanziata e gli elementi utili per valutare la natura illecita del contenuto. Puoi indicare le norme che ritieni violate, se le conosci. Non riportare più informazioni personali di quelle indispensabili.</small></label>
+<textarea id="motivo" maxlength="3000" required></textarea>
+<h3>3. Dati di contatto</h3>
+<label for="nome">Nome e cognome o denominazione (obbligatorio, salvo l'eccezione indicata di seguito).</label>
+<input type="text" id="nome" maxlength="120" autocomplete="name">
+<label for="email">Indirizzo email (obbligatorio, salvo l'eccezione indicata di seguito).</label>
+<input type="email" id="email" maxlength="254" autocomplete="email">
+<label class="chk"><input type="checkbox" id="minori"><span><b>Dichiarazione facoltativa:</b> La segnalazione riguarda informazioni che si ritiene coinvolgano uno dei reati di cui agli articoli da 3 a 7 della direttiva 2011/93/UE, relativi all'abuso e allo sfruttamento sessuale dei minori. In questo caso, ai sensi dell'art. 16, par. 2, lett. c), DSA, posso non indicare nome ed email.</span></label>
+<p class="nota">Se non fornisci un indirizzo email in tale ipotesi, non possiamo inviarti conferme o aggiornamenti via email. Conserva il riferimento della pratica mostrato all'invio.</p>
+<h3>4. Dichiarazione di buona fede (obbligatoria)</h3>
+<label class="chk"><input type="checkbox" id="bf"><span>Dichiaro di ritenere in buona fede che le informazioni e le dichiarazioni contenute in questa segnalazione siano esatte e complete.</span></label>
+<h3>Informazioni sul trattamento dei dati</h3>
+<p class="nota">Il Titolare è Matteo Bongiorno, <a href="mailto:info@frogsapp.com">info@frogsapp.com</a>. Trattiamo i dati e i contenuti necessari per ricevere, valutare e documentare la segnalazione, adempiere agli obblighi applicabili, comunicare la decisione e tutelare i diritti e la sicurezza delle persone. La base giuridica è l'adempimento degli obblighi di legge applicabili e, per la gestione e tutela del servizio, il legittimo interesse del Titolare e dei destinatari del servizio. Le segnalazioni sono accessibili al personale autorizzato e alle autorità nei casi previsti dalla legge. Nome ed email non sono comunicati ordinariamente all'autore del contenuto segnalato. Le pratiche sono conservate di norma per 12 mesi dalla chiusura, con le limitazioni e le eccezioni specificate nell'Informativa privacy, disponibile su <a href="privacy.html">frogsapp.com</a>. Per esercitare i tuoi diritti, scrivi a <a href="mailto:info@frogsapp.com">info@frogsapp.com</a>.</p>
+<p id="msg" class="err" role="alert" hidden></p>
+<button type="submit" id="go">Invia segnalazione</button>
+</form>
+<div id="done" class="esito" role="status" hidden><p><b>Segnalazione ricevuta.</b></p><p id="testo"></p></div>
+<h2>Decisioni e contestazioni</h2>
+<p>Frog’s può adottare provvedimenti proporzionati nei confronti di contenuti e account che violano la legge o i Termini. Comunichiamo agli interessati le decisioni e le motivazioni previste dalla normativa applicabile, comprese le informazioni sui mezzi di contestazione. L'oscuramento cautelare automatico al raggiungimento di tre segnalazioni aperte provenienti da account distinti riguarda piatti, commenti e storie; non equivale a una decisione sulla liceità del contenuto. Le segnalazioni inviate da questo modulo sono valutate separatamente e non concorrono a tale soglia.</p>
+<p>Puoi chiedere il riesame della decisione scrivendo a <a href="mailto:info@frogsapp.com">info@frogsapp.com</a>, indicando il riferimento della pratica, il provvedimento che contesti e le ragioni della contestazione. Il riesame è gratuito e umano; l'obiettivo ordinario è fornire riscontro entro 15 giorni dalla ricezione. Restano salvi gli eventuali ulteriori rimedi previsti dalla legge, incluso il ricorso all'autorità giudiziaria.</p>
+<p>Ai sensi dell'art. 53 DSA, puoi inoltre presentare un reclamo al Coordinatore dei servizi digitali dello Stato membro in cui risiedi o sei stabilito, per una presunta violazione del DSA da parte del fornitore. In Italia il Coordinatore è AGCOM (<a href="https://www.agcom.it">www.agcom.it</a>). Questo reclamo non sostituisce una contestazione della singola decisione né preclude gli altri rimedi disponibili.</p>
+<h2>Sicurezza e protezione dei minori</h2>
+<p>Frog’s è riservata ai maggiorenni. Sono vietati lo sfruttamento e gli abusi sessuali sui minori, i relativi materiali, l'adescamento, le minacce o qualsiasi altra condotta che metta a rischio i minori. Segnala immediatamente tali contenuti e condotte tramite l'app, il modulo sopra riportato oppure il referente designato per la sicurezza dei minori: <a href="mailto:info@frogsapp.com">info@frogsapp.com</a>. Frog’s valuta senza ritardo le segnalazioni pertinenti, adotta le misure appropriate e coopera con le autorità competenti secondo gli obblighi di legge.</p>
 <p class="foot">Frog’s · <a href="mailto:info@frogsapp.com">info@frogsapp.com</a></p>
 </div>
+<script>
+(function () {
+  var URL_FN = 'https://qukvhsbaubithfabcfms.supabase.co/functions/v1/segnala-contenuto';
+  var CONFERMA = "Il riferimento della tua pratica è {{riferimento}}. Conserva questo codice. Prendiamo in carico le segnalazioni entro 24 ore nei giorni lavorativi e le concludiamo ordinariamente entro 7 giorni. I casi urgenti sono trattati senza ritardo. Se hai indicato un indirizzo email, ricevi anche una conferma e la comunicazione dell'esito.";
+  var $ = function (i) { return document.getElementById(i); };
+  function mostra(t) { var e = $('msg'); e.textContent = t; e.hidden = !t; }
+  $('f').addEventListener('submit', function (ev) {
+    ev.preventDefault(); mostra('');
+    var m = $('minori').checked, em = $('email').value.trim(), nome = $('nome').value.trim();
+    if ($('contenuto').value.trim().length < 3) return mostra('Indica dove si trova il contenuto.');
+    if ($('motivo').value.trim().length < 10) return mostra('Spiega il motivo della segnalazione (almeno 10 caratteri).');
+    if (!m && nome.length < 2) return mostra('Indica il tuo nome e cognome o la denominazione.');
+    if ((!m || em) && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) return mostra('Indica un indirizzo email valido.');
+    if (!$('bf').checked) return mostra('Serve la dichiarazione di buona fede.');
+    $('go').disabled = true;
+    fetch(URL_FN, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sito: $('sito').value, categoria: m ? 'minori' : 'illecito', contenuto: $('contenuto').value, motivo: $('motivo').value, nome: nome, email: em, buona_fede: true }) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (!j.ok) { $('go').disabled = false; return mostra(j.errore || 'Invio non riuscito. Riprova o scrivi a info@frogsapp.com.'); }
+        $('f').hidden = true; $('testo').textContent = CONFERMA.replace('{{riferimento}}', j.ref); $('done').hidden = false; $('done').scrollIntoView({ block: 'center' });
+      })
+      .catch(function () { $('go').disabled = false; mostra('Invio non riuscito. Riprova o scrivi a info@frogsapp.com.'); });
+  });
+})();
+</script>
 </body>
 </html>
